@@ -1,0 +1,22 @@
+|--- Contract_Month-to-month <= 0.50
+|   |--- InternetService_Fiber optic <= 0.50
+|   |   |--- Contract_Two year <= 0.50
+|   |   |   |--- class: 0
+|   |   |--- Contract_Two year >  0.50
+|   |   |   |--- class: 0
+|   |--- InternetService_Fiber optic >  0.50
+|   |   |--- tenure <= 1.55
+|   |   |   |--- class: 0
+|   |   |--- tenure >  1.55
+|   |   |   |--- class: 0
+|--- Contract_Month-to-month >  0.50
+|   |--- InternetService_Fiber optic <= 0.50
+|   |   |--- tenure <= -1.10
+|   |   |   |--- class: 0
+|   |   |--- tenure >  -1.10
+|   |   |   |--- class: 0
+|   |--- InternetService_Fiber optic >  0.50
+|   |   |--- tenure <= -0.69
+|   |   |   |--- class: 1
+|   |   |--- tenure >  -0.69
+|   |   |   |--- class: 0
